@@ -1,1 +1,4 @@
-[![Del.Wang](https://github.com/idootop/idootop/assets/35302658/3b3b07ce-6c19-453e-81f4-942a755c04d4)](https://del.wang)
+<a href="https://del.wang" target="_blank">
+  <img width="1920" height="640" alt="心之所向，道之所往。" src="https://github.com/user-attachments/assets/039681ed-07b0-43b8-ba38-4dc92691da25" />
+<a>
+
